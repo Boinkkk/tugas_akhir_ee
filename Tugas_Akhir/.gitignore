@@ -1,0 +1,13 @@
+logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+runs/
+build/
+*.egg-info/
+
+# Personal scratch links with local machine paths
+link.txt

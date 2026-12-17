@@ -1,0 +1,31 @@
+# Excluded coursework & cache folders
+TUGAS_3/
+TUGAS_4/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode, build, test, and linter caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+wheels/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
