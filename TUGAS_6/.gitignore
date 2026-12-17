@@ -12,9 +12,6 @@ wheels/
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Large raw & preprocessed CSV datasets (too large / regenerable)
-*.csv
-
 # Model checkpoints & binaries
 *.pth
 *.h5

@@ -8,6 +8,3 @@ __pycache__/
 runs/
 build/
 *.egg-info/
-
-# Personal scratch links with local machine paths
-link.txt

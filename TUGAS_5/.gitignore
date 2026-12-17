@@ -15,9 +15,6 @@ wheels/
 # Personal email & irrelevant non-project files
 *.eml
 
-# Large raw & preprocessed CSV datasets (too large / regenerable)
-*.csv
-
 # Trained model weights (binary checkpoints)
 *.pth
 *.h5

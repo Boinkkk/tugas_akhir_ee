@@ -8,7 +8,7 @@ Repositori ini berisi rangkaian pengerjaan tugas Information Extraction (IE) / N
 
 ## Reproduksi Environment
 
-Setiap folder aktif memiliki file `requirements.txt` masing-masing (folder `TUGAS_3/`, `TUGAS_4/`, virtual environment `.venv/`, dataset `.csv` besar, bobot model biner `.pth`/`.h5`, serta file pribadi di-ignore dari Git):
+Setiap folder aktif memiliki file `requirements.txt` masing-masing serta dataset `.csv` pada `TUGAS_5/` dan `TUGAS_6/` (folder `TUGAS_3/`, `TUGAS_4/`, `.cache/`, virtual environment `.venv/`, bobot model biner `.pth`/`.h5`, serta file pribadi di-ignore dari Git):
 
 ```bash
 # Contoh untuk Tugas_Akhir (dari dalam folder Tugas_Akhir)

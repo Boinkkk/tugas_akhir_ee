@@ -1,0 +1,58 @@
+
+---
+
+### 1. Akses Langsung File & Folder Lokal di Komputer (`file://`)
+
+#### A. Dokumen Laporan & Kode Proyek
+* **Folder Proyek Utama:** [d:\EE\Tugas_Akhir](file:///d:/EE/Tugas_Akhir)
+* **Laporan Duplikasi:** [UAS-Code-230411200206.pdf](file:///d:/EE/Tugas_Akhir/UAS-Code-230411200206.pdf)
+* **Laporan Rangkuman Paper:** [UAS-Summary-230411200206.pdf](file:///d:/EE/Tugas_Akhir/UAS-Summary-230411200206.pdf)
+* **Laporan Modifikasi:** [UAS-Modif-230411200206.pdf](file:///d:/EE/Tugas_Akhir/UAS-Modif-230411200206.pdf)
+* **File Kode yang Dimodifikasi:** [pipeline.py](file:///d:/EE/Tugas_Akhir/src/calon/model/pipeline.py)
+* **Catatan Baris Perubahan:** [changes.md](file:///d:/EE/Tugas_Akhir/changes.md)
+
+#### B. Skrip Pengujian & Data Hasil Eksperimen Lokal
+* **Skrip Duplikasi Asli:** [run_duplication.py](file:///C:/Users/Boinkk/.gemini/antigravity/brain/7da734c8-9f3c-4d42-8ed4-c312053d4815/scratch/run_duplication.py)
+* **Hasil JSON Duplikasi:** [duplication_results.json](file:///C:/Users/Boinkk/.gemini/antigravity/brain/7da734c8-9f3c-4d42-8ed4-c312053d4815/scratch/duplication_results.json)
+* **Skrip Uji Modifikasi:** [run_modification.py](file:///C:/Users/Boinkk/.gemini/antigravity/brain/7da734c8-9f3c-4d42-8ed4-c312053d4815/scratch/run_modification.py)
+* **Hasil JSON Modifikasi:** [modification_results.json](file:///C:/Users/Boinkk/.gemini/antigravity/brain/7da734c8-9f3c-4d42-8ed4-c312053d4815/scratch/modification_results.json)
+
+#### C. Model & Dataset yang Sudah Terunduh di Cache Lokal
+* **Folder Cache Utama Hugging Face:** [D:\EE\.cache\hf\hub](file:///D:/EE/.cache/hf/hub)
+* **Dataset CrossNER (5 domain uji):** [datasets--mneb--cross-ner](file:///D:/EE/.cache/hf/hub/datasets--mneb--cross-ner/snapshots/0c4c64e7fd0b6847b2a9019c5677da47cab71980)
+* **Dataset CrossRE (6 domain uji):** [datasets--DFKI-SLT--cross_re](file:///D:/EE/.cache/hf/hub/datasets--DFKI-SLT--cross_re/snapshots/ff705db977307983178d66c63073921ce642aab1)
+* **Checkpoint Model `calon-ai/calon-0.6b`:** [models--calon-ai--calon-0.6b](file:///D:/EE/.cache/hf/hub/models--calon-ai--calon-0.6b/snapshots/7b7397e1dbb7466f8377d4f4316f3e6f0b6430ad)
+* **Backbone `Qwen/Qwen3-0.6B`:** [models--Qwen--Qwen3-0.6B](file:///D:/EE/.cache/hf/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca)
+
+---
+
+### 2. Tautan Online Resmi (Paper, Repositori, Model, & Dataset)
+
+#### A. Paper, Kode, & Model
+* **Paper (arXiv):** https://arxiv.org/abs/2610.17113
+* **Paper Versi Web (arXiv HTML):** https://arxiv.org/html/2610.17113v1
+* **Repositori Kode Resmi (GitHub):** https://github.com/extraordinarylab/calon
+* **Model Rilis CalOn 0.6B (Hugging Face):** https://huggingface.co/calon-ai/calon-0.6b
+* **Organisasi Hugging Face CalOn:** https://huggingface.co/calon-ai
+* **Model Backbone `Qwen3-0.6B`:** https://huggingface.co/Qwen/Qwen3-0.6B
+
+#### B. Dataset *Testing* yang Dijalankan Secara Lokal
+* **CrossNER (`mneb/cross-ner`):** https://huggingface.co/datasets/mneb/cross-ner
+* **CrossRE (`DFKI-SLT/cross_re`):** https://huggingface.co/datasets/DFKI-SLT/cross_re
+
+#### C. Dataset *Training* dalam Kode Repositori (`src/calon/data/` & `src/calon/synth/`)
+* **Few-NERD:** https://huggingface.co/datasets/DFKI-SLT/few-nerd
+* **FiNERWeb:** https://huggingface.co/datasets/mneb/finerweb-english
+* **Pile-NER Type:** https://huggingface.co/datasets/Universal-NER/Pile-NER-type
+* **Pile-NER Definition:** https://huggingface.co/datasets/Universal-NER/Pile-NER-definition
+* **MASSIVE:** https://huggingface.co/datasets/AmazonScience/massive
+* **REBEL:** https://huggingface.co/datasets/mneb/rebel
+
+#### D. Dataset *Testing* Tambahan yang Terdaftar di Kode Repositori
+* **MIT Movie:** https://huggingface.co/datasets/mneb/mit-movie
+* **MIT Restaurant:** https://huggingface.co/datasets/mneb/mit-restaurant
+* **ai4privacy OpenPII:** https://huggingface.co/datasets/ai4privacy/pii-masking-openpii-1.5m
+* **SPY (Legal & Medical):** https://huggingface.co/datasets/mneb/spy
+* **CASIE (HF & GitHub asli):** https://huggingface.co/datasets/mneb/casie dan https://github.com/Ebiquity/CASIE
+* **MLEE:** https://huggingface.co/datasets/mneb/mlee
+* **M2E2:** https://huggingface.co/datasets/mneb/m2e2
